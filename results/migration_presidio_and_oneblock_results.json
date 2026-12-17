@@ -1,0 +1,388 @@
+{
+  "generated_at_utc": "2026-12-17T20:52:26Z",
+  "presidio_table_reproduction": {
+    "table1_value_weighted_input_wu_exact": 464.086,
+    "table1_value_weighted_input_wu_rounded": 464,
+    "table2_bip360_p2mr_output_wu": 172,
+    "table2_fixed_overhead_segwit_wu": 214,
+    "table3_unbatched_tx_wu": 678,
+    "table3_tx_per_block": 5898.38,
+    "batch_models": {
+      "unbatched_1in_1out_value_weighted": {
+        "per_utxo_wu": 678.09,
+        "per_utxo_vbytes": 169.52,
+        "utxos_migrated_per_100pct_day": 849258.6,
+        "utxos_migrated_per_25pct_day": 212314.6
+      },
+      "batched_5in_1out_value_weighted": {
+        "per_utxo_wu": 506.89,
+        "per_utxo_vbytes": 126.72,
+        "utxos_migrated_per_100pct_day": 1136094.4,
+        "utxos_migrated_per_25pct_day": 284023.6
+      },
+      "batched_10in_1out_value_weighted": {
+        "per_utxo_wu": 485.49,
+        "per_utxo_vbytes": 121.37,
+        "utxos_migrated_per_100pct_day": 1186172.9,
+        "utxos_migrated_per_25pct_day": 296543.2
+      },
+      "batched_10in_10out_exchange_fan": {
+        "per_utxo_wu": 640.29,
+        "per_utxo_vbytes": 160.07,
+        "utxos_migrated_per_100pct_day": 899395.5,
+        "utxos_migrated_per_25pct_day": 224848.9
+      },
+      "batched_10in_1out_native_segwit_p2wpkh": {
+        "per_utxo_wu": 293.4,
+        "per_utxo_vbytes": 73.35,
+        "utxos_migrated_per_100pct_day": 1962748.5,
+        "utxos_migrated_per_25pct_day": 490687.1
+      }
+    },
+    "migration_days_matrix": {
+      "presidio_90pct_956830_utxos": {
+        "unbatched_1in_1out_value_weighted": {
+          "days_at_100pct_block_space": 1.127,
+          "days_at_25pct_block_space": 4.507
+        },
+        "batched_5in_1out_value_weighted": {
+          "days_at_100pct_block_space": 0.842,
+          "days_at_25pct_block_space": 3.369
+        },
+        "batched_10in_1out_value_weighted": {
+          "days_at_100pct_block_space": 0.807,
+          "days_at_25pct_block_space": 3.227
+        },
+        "batched_10in_10out_exchange_fan": {
+          "days_at_100pct_block_space": 1.064,
+          "days_at_25pct_block_space": 4.255
+        },
+        "batched_10in_1out_native_segwit_p2wpkh": {
+          "days_at_100pct_block_space": 0.487,
+          "days_at_25pct_block_space": 1.95
+        }
+      },
+      "dec2026_90pct_952109_utxos": {
+        "unbatched_1in_1out_value_weighted": {
+          "days_at_100pct_block_space": 1.121,
+          "days_at_25pct_block_space": 4.484
+        },
+        "batched_5in_1out_value_weighted": {
+          "days_at_100pct_block_space": 0.838,
+          "days_at_25pct_block_space": 3.352
+        },
+        "batched_10in_1out_value_weighted": {
+          "days_at_100pct_block_space": 0.803,
+          "days_at_25pct_block_space": 3.211
+        },
+        "batched_10in_10out_exchange_fan": {
+          "days_at_100pct_block_space": 1.059,
+          "days_at_25pct_block_space": 4.234
+        },
+        "batched_10in_1out_native_segwit_p2wpkh": {
+          "days_at_100pct_block_space": 0.485,
+          "days_at_25pct_block_space": 1.94
+        }
+      },
+      "presidio_97_75pct_5267653_utxos": {
+        "unbatched_1in_1out_value_weighted": {
+          "days_at_100pct_block_space": 6.203,
+          "days_at_25pct_block_space": 24.811
+        },
+        "batched_5in_1out_value_weighted": {
+          "days_at_100pct_block_space": 4.637,
+          "days_at_25pct_block_space": 18.547
+        },
+        "batched_10in_1out_value_weighted": {
+          "days_at_100pct_block_space": 4.441,
+          "days_at_25pct_block_space": 17.764
+        },
+        "batched_10in_10out_exchange_fan": {
+          "days_at_100pct_block_space": 5.857,
+          "days_at_25pct_block_space": 23.428
+        },
+        "batched_10in_1out_native_segwit_p2wpkh": {
+          "days_at_100pct_block_space": 2.684,
+          "days_at_25pct_block_space": 10.735
+        }
+      },
+      "dec2026_98pct_7108293_utxos": {
+        "unbatched_1in_1out_value_weighted": {
+          "days_at_100pct_block_space": 8.37,
+          "days_at_25pct_block_space": 33.48
+        },
+        "batched_5in_1out_value_weighted": {
+          "days_at_100pct_block_space": 6.257,
+          "days_at_25pct_block_space": 25.027
+        },
+        "batched_10in_1out_value_weighted": {
+          "days_at_100pct_block_space": 5.993,
+          "days_at_25pct_block_space": 23.971
+        },
+        "batched_10in_10out_exchange_fan": {
+          "days_at_100pct_block_space": 7.903,
+          "days_at_25pct_block_space": 31.614
+        },
+        "batched_10in_1out_native_segwit_p2wpkh": {
+          "days_at_100pct_block_space": 3.622,
+          "days_at_25pct_block_space": 14.486
+        }
+      },
+      "dec2026_exposed_keys_consolidated_16738135": {
+        "unbatched_1in_1out_value_weighted": {
+          "days_at_100pct_block_space": 19.709,
+          "days_at_25pct_block_space": 78.836
+        },
+        "batched_5in_1out_value_weighted": {
+          "days_at_100pct_block_space": 14.733,
+          "days_at_25pct_block_space": 58.932
+        },
+        "batched_10in_1out_value_weighted": {
+          "days_at_100pct_block_space": 14.111,
+          "days_at_25pct_block_space": 56.444
+        },
+        "batched_10in_10out_exchange_fan": {
+          "days_at_100pct_block_space": 18.61,
+          "days_at_25pct_block_space": 74.442
+        },
+        "batched_10in_1out_native_segwit_p2wpkh": {
+          "days_at_100pct_block_space": 8.528,
+          "days_at_25pct_block_space": 34.112
+        }
+      },
+      "dec2026_tail_remaining_2pct_value_158300000_utxos": {
+        "unbatched_1in_1out_value_weighted": {
+          "days_at_100pct_block_space": 186.398,
+          "days_at_25pct_block_space": 745.592
+        },
+        "batched_5in_1out_value_weighted": {
+          "days_at_100pct_block_space": 139.337,
+          "days_at_25pct_block_space": 557.348
+        },
+        "batched_10in_1out_value_weighted": {
+          "days_at_100pct_block_space": 133.454,
+          "days_at_25pct_block_space": 533.818
+        },
+        "batched_10in_10out_exchange_fan": {
+          "days_at_100pct_block_space": 176.007,
+          "days_at_25pct_block_space": 704.028
+        },
+        "batched_10in_1out_native_segwit_p2wpkh": {
+          "days_at_100pct_block_space": 80.652,
+          "days_at_25pct_block_space": 322.609
+        }
+      },
+      "presidio_full_set_173190000_utxos": {
+        "unbatched_1in_1out_value_weighted": {
+          "days_at_100pct_block_space": 203.931,
+          "days_at_25pct_block_space": 815.723
+        },
+        "batched_5in_1out_value_weighted": {
+          "days_at_100pct_block_space": 152.443,
+          "days_at_25pct_block_space": 609.773
+        },
+        "batched_10in_1out_value_weighted": {
+          "days_at_100pct_block_space": 146.007,
+          "days_at_25pct_block_space": 584.03
+        },
+        "batched_10in_10out_exchange_fan": {
+          "days_at_100pct_block_space": 192.563,
+          "days_at_25pct_block_space": 770.251
+        },
+        "batched_10in_1out_native_segwit_p2wpkh": {
+          "days_at_100pct_block_space": 88.239,
+          "days_at_25pct_block_space": 352.954
+        }
+      }
+    },
+    "gen2_p2mr_post_quantum_spend_costs": {
+      "BIP363_SHRINCS_stateful_548B": {
+        "sig_bytes": 548,
+        "pk_bytes": 48,
+        "gen2_1in1out_wu": 1015,
+        "gen2_1in1out_vbytes": 253.75,
+        "gen2_1in2out_wu": 1187,
+        "gen2_1in2out_vbytes": 296.75,
+        "days_to_spend_952k_p2mr_at_25pct": 7.85,
+        "days_to_spend_7_11M_p2mr_at_25pct": 58.61
+      },
+      "BramCohen_Ring8x_stateless_2561B": {
+        "sig_bytes": 2561,
+        "pk_bytes": 48,
+        "gen2_1in1out_wu": 3028,
+        "gen2_1in1out_vbytes": 757.0,
+        "gen2_1in2out_wu": 3200,
+        "gen2_1in2out_vbytes": 800.0,
+        "days_to_spend_952k_p2mr_at_25pct": 21.16,
+        "days_to_spend_7_11M_p2mr_at_25pct": 158.0
+      },
+      "FIPS204_ML_DSA_44_2420B": {
+        "sig_bytes": 2420,
+        "pk_bytes": 1312,
+        "gen2_1in1out_wu": 4155,
+        "gen2_1in1out_vbytes": 1038.75,
+        "gen2_1in2out_wu": 4327,
+        "gen2_1in2out_vbytes": 1081.75,
+        "days_to_spend_952k_p2mr_at_25pct": 28.62,
+        "days_to_spend_7_11M_p2mr_at_25pct": 213.64
+      },
+      "BramCohen_BGS_CC_stateless_3605B": {
+        "sig_bytes": 3605,
+        "pk_bytes": 48,
+        "gen2_1in1out_wu": 4072,
+        "gen2_1in1out_vbytes": 1018.0,
+        "gen2_1in2out_wu": 4244,
+        "gen2_1in2out_vbytes": 1061.0,
+        "days_to_spend_952k_p2mr_at_25pct": 28.07,
+        "days_to_spend_7_11M_p2mr_at_25pct": 209.54
+      },
+      "BIP363_SHRINCS_stateless_5777B": {
+        "sig_bytes": 5777,
+        "pk_bytes": 48,
+        "gen2_1in1out_wu": 6244,
+        "gen2_1in1out_vbytes": 1561.0,
+        "gen2_1in2out_wu": 6416,
+        "gen2_1in2out_vbytes": 1604.0,
+        "days_to_spend_952k_p2mr_at_25pct": 42.43,
+        "days_to_spend_7_11M_p2mr_at_25pct": 316.79
+      },
+      "FIPS205_SLH_DSA_SHA2_128s_7856B": {
+        "sig_bytes": 7856,
+        "pk_bytes": 32,
+        "gen2_1in1out_wu": 8307,
+        "gen2_1in1out_vbytes": 2076.75,
+        "gen2_1in2out_wu": 8479,
+        "gen2_1in2out_vbytes": 2119.75,
+        "days_to_spend_952k_p2mr_at_25pct": 56.07,
+        "days_to_spend_7_11M_p2mr_at_25pct": 418.64
+      }
+    }
+  },
+  "muneeb_ali_one_block_pq_test": {
+    "is_hard_fork": true,
+    "consensus_limits_broken": {
+      "MAX_BLOCK_WEIGHT": 4000000,
+      "MAX_BLOCK_SIGOPS_COST": 80000,
+      "MAX_PROTOCOL_MESSAGE_LENGTH_bytes": 4000000,
+      "DEFAULT_MAX_MEMPOOL_SIZE_MB": 300,
+      "DEFAULT_DBCACHE_MB": 450
+    },
+    "timeline_precedents": {
+      "ali_claimed_days": 180,
+      "segwit_bip141_days": 612,
+      "taproot_bip341_days": 665,
+      "ali_pct_of_segwit": 29.41,
+      "ali_pct_of_taproot": 27.07
+    },
+    "cohort_simulations": {
+      "exposed_15M_unbatched_1in1out": {
+        "utxos_moved": 15000000,
+        "tx_count": 15000000,
+        "raw_block_size_GB": 3.711,
+        "block_weight_GWU": 10.17,
+        "exceeds_4M_WU_limit_by_x": 2542.5,
+        "bip152_compact_block_MB": 90.0,
+        "exceeds_4MB_p2p_msg_limit_by_x": 22.5,
+        "bip152_48bit_shortid_collision_prob_pct": 32.95,
+        "download_100mbps_s": 296.9,
+        "fanout_8peers_50mbps_s": 4750.1,
+        "sig_verify_8core_libsecp_s": 101.2,
+        "utxo_dbcache_spill_nvme_s": 235.0,
+        "total_block_relay_and_validate_s": 633.1,
+        "competing_block_fork_prob_pct": 65.19,
+        "equivalent_ordinary_4M_full_block_days": 17.66,
+        "equivalent_ordinary_25pct_lane_days": 70.64
+      },
+      "exposed_15M_batched_10in1out": {
+        "utxos_moved": 15000000,
+        "tx_count": 1500000,
+        "raw_block_size_GB": 2.43,
+        "block_weight_GWU": 7.281,
+        "exceeds_4M_WU_limit_by_x": 1820.2,
+        "bip152_compact_block_MB": 9.0,
+        "exceeds_4MB_p2p_msg_limit_by_x": 2.25,
+        "bip152_48bit_shortid_collision_prob_pct": 0.4,
+        "download_100mbps_s": 194.4,
+        "fanout_8peers_50mbps_s": 3110.4,
+        "sig_verify_8core_libsecp_s": 101.2,
+        "utxo_dbcache_spill_nvme_s": 235.0,
+        "total_block_relay_and_validate_s": 530.6,
+        "competing_block_fork_prob_pct": 58.7,
+        "equivalent_ordinary_4M_full_block_days": 12.64,
+        "equivalent_ordinary_25pct_lane_days": 50.57
+      },
+      "exposed_100_37M_same_key_consolidated_16_74M_txs": {
+        "utxos_moved": 100367587,
+        "tx_count": 16738135,
+        "raw_block_size_GB": 15.825,
+        "block_weight_GWU": 36.31,
+        "exceeds_4M_WU_limit_by_x": 9077.5,
+        "bip152_compact_block_MB": 100.43,
+        "exceeds_4MB_p2p_msg_limit_by_x": 25.11,
+        "bip152_48bit_shortid_collision_prob_pct": 39.21,
+        "download_100mbps_s": 1266.0,
+        "fanout_8peers_50mbps_s": 20256.2,
+        "sig_verify_8core_libsecp_s": 677.5,
+        "utxo_dbcache_spill_nvme_s": 2369.2,
+        "total_block_relay_and_validate_s": 4312.7,
+        "competing_block_fork_prob_pct": 99.92,
+        "equivalent_ordinary_4M_full_block_days": 63.05,
+        "equivalent_ordinary_25pct_lane_days": 252.21
+      },
+      "value_98pct_7_11M_unbatched": {
+        "utxos_moved": 7108293,
+        "tx_count": 7108293,
+        "raw_block_size_GB": 1.759,
+        "block_weight_GWU": 4.819,
+        "exceeds_4M_WU_limit_by_x": 1204.9,
+        "bip152_compact_block_MB": 42.65,
+        "exceeds_4MB_p2p_msg_limit_by_x": 10.66,
+        "bip152_48bit_shortid_collision_prob_pct": 8.58,
+        "download_100mbps_s": 140.7,
+        "fanout_8peers_50mbps_s": 2251.0,
+        "sig_verify_8core_libsecp_s": 48.0,
+        "utxo_dbcache_spill_nvme_s": 37.7,
+        "total_block_relay_and_validate_s": 226.4,
+        "competing_block_fork_prob_pct": 31.43,
+        "equivalent_ordinary_4M_full_block_days": 8.37,
+        "equivalent_ordinary_25pct_lane_days": 33.48
+      },
+      "all_165_4M_utxos_unbatched": {
+        "utxos_moved": 165400000,
+        "tx_count": 165400000,
+        "raw_block_size_GB": 40.92,
+        "block_weight_GWU": 112.141,
+        "exceeds_4M_WU_limit_by_x": 28035.3,
+        "bip152_compact_block_MB": 992.4,
+        "exceeds_4MB_p2p_msg_limit_by_x": 248.1,
+        "bip152_48bit_shortid_collision_prob_pct": 100.0,
+        "download_100mbps_s": 3273.6,
+        "fanout_8peers_50mbps_s": 52377.5,
+        "sig_verify_8core_libsecp_s": 1116.5,
+        "utxo_dbcache_spill_nvme_s": 3995.0,
+        "total_block_relay_and_validate_s": 8385.0,
+        "competing_block_fork_prob_pct": 100.0,
+        "equivalent_ordinary_4M_full_block_days": 194.73,
+        "equivalent_ordinary_25pct_lane_days": 778.93
+      },
+      "all_165_4M_utxos_batched_10in1out": {
+        "utxos_moved": 165400000,
+        "tx_count": 16540000,
+        "raw_block_size_GB": 26.795,
+        "block_weight_GWU": 80.285,
+        "exceeds_4M_WU_limit_by_x": 20071.3,
+        "bip152_compact_block_MB": 99.24,
+        "exceeds_4MB_p2p_msg_limit_by_x": 24.81,
+        "bip152_48bit_shortid_collision_prob_pct": 38.49,
+        "download_100mbps_s": 2143.6,
+        "fanout_8peers_50mbps_s": 34297.3,
+        "sig_verify_8core_libsecp_s": 1116.5,
+        "utxo_dbcache_spill_nvme_s": 3995.0,
+        "total_block_relay_and_validate_s": 7255.0,
+        "competing_block_fork_prob_pct": 100.0,
+        "equivalent_ordinary_4M_full_block_days": 139.42,
+        "equivalent_ordinary_25pct_lane_days": 557.66
+      }
+    }
+  }
+}
