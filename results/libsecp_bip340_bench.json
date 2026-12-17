@@ -1,0 +1,7 @@
+{
+  "nodeVersion": "v24.19.0",
+  "opensslVersion": "3.5.7",
+  "libsecp256k1TinySecpWasmBip340VerifyUs": 466.76,
+  "libsecp256k1TinySecpWasmNsPerByte": 7293.13,
+  "opensslSha256NsPerCompression": 210.47
+}

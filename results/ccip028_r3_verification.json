@@ -1,0 +1,27 @@
+{
+  "commit_tested": "8969990790fa334e0be7964205afc0736eb8e6f120d6febd08cf8cd4d961a61e",
+  "file_sha256": {
+    "ccd015": "8522dd046b0e5d29f302883c4bf88624b691c5297a44931538b20e3a61824f97",
+    "mia_rung": "64338689c32839ec58f34c4f30c36957e3c606207913781aee6dae7ac7b53f9b",
+    "ccd016": "163493a1197efd7adaa363491042380182580378a2c8011f95af4f55a328f547",
+    "proposal": "342c714667c91cb87a85e8d7f582a753c4c78ed553bd29bbd22cf921d01f6392"
+  },
+  "finding_1_reduce_offer_pause_and_double_fold": {
+    "initial_rung_mia": 20000000000,
+    "initial_ask_at_par_190000": 37050000,
+    "paused_withdraw_mia": 5000000000,
+    "remaining_seated_mia": 15000000000,
+    "repriced_ask_while_paused_at_par_200000": 29250000,
+    "reduce_offer_checks_paused": false,
+    "unpaused_withdraw_executes_redundant_second_change_offer": true
+  },
+  "finding_2_dev_pay_telemetry_and_1umia_boundary": {
+    "get_info_or_readonly_exposes_dev_total_or_dev_held": false,
+    "randomized_50k_steps_conservation_holds": true,
+    "max_dev_total_observed": 20000000000000,
+    "dev_cap_exact": 20000000000000,
+    "rapha_plus_friedger_paid": 20000000000000,
+    "terminal_1umia_pay_devs_reverts_u15016": true
+  },
+  "sorted_book_5000_ops_order_violations": 0
+}

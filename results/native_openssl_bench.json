@@ -1,0 +1,16 @@
+{
+  "nodeVersion": "v24.19.0",
+  "opensslVersion": "3.5.7",
+  "nativeOpenSslP521VerifyUs": 2649.33,
+  "nativeOpenSslSecp256k1VerifyUs": 607.95,
+  "nativeP521VsSecp256k1RatioPerSig": 4.36,
+  "nativeP521VsSecp256k1RatioPerByte133vs64": 2.1,
+  "nobleJsBip340VerifyUs": 3222.65,
+  "nativeOpenSslSha256NsPerCompression": 171.18,
+  "shrincsStatelessWorst2792CompEstUs": 477.93,
+  "shrincsStatefulMin255CompEstUs": 43.65,
+  "block29136P521Verifies1CoreSec": 77.19,
+  "block29136P521Verifies2CoreSec": 38.6,
+  "block29136P521Verifies4CoreSec": 19.3,
+  "singleInput998P521VerifiesSec": 2.644
+}

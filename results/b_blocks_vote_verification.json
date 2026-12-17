@@ -1,0 +1,385 @@
+{
+  "clar_bytes": 63594,
+  "clar_max_deploy_limit_bytes": 102400,
+  "clar_sha256": "df592a83f6317fb8e128bfbcb49b1c35ce7879fce19e8d6ab578b7b26ea8ad4a",
+  "snapshot_block": 9738858,
+  "destination_constant": "SM2JTZ2DHHQFS6J3KVFTPCV72MCN0C03J2ZH6K039",
+  "terms_len": 337,
+  "clar_row_count": 805,
+  "clar_unique_principals": 805,
+  "clar_duplicate_count": 0,
+  "clar_sum_points": 50485378492293923,
+  "total_points_constant": 50485378492293923,
+  "sum_matches_total_points": true,
+  "quorum_points": 5048537849229392,
+  "clar_matches_voters_json_exact": true,
+  "voters_matches_holders_ge_100B_exact": true,
+  "min_voter_points": 13800000000,
+  "max_below_cutoff_points": 8541626955,
+  "below_cutoff_wallet_count": 5068,
+  "below_cutoff_sum_points": 29215470751518,
+  "excluded_nonzero_count": 9,
+  "excluded_sum_points": 49485406036954559,
+  "eligible_plus_excluded_equals_1B_supply": true,
+  "contract_principals_in_snapshot": [
+    {
+      "principal": "SP102V8P0F7JX67ARQ77WEA3D3CFB5XW39REDT0AM.executor-dao",
+      "points": 84715136290299,
+      "b_tokens": 847151.3629
+    },
+    {
+      "principal": "SP28MP1HQDJWQAFSQJN2HBAXBVP7H7THD1W2NYZVK.pandi-panda-wallet",
+      "points": 6327721518140,
+      "b_tokens": 63277.2152
+    },
+    {
+      "principal": "SP3EWCDA3V8HCP64CSETSNYXZ25WC4AJ95EC0ZEST.treasury",
+      "points": 5328505885872,
+      "b_tokens": 53285.0589
+    },
+    {
+      "principal": "SP22KATK6MJF40987KB2KSZQ6E027HQ0CPP73C9Y.b-welsh-v1",
+      "points": 2385035136174,
+      "b_tokens": 23850.3514
+    },
+    {
+      "principal": "SP22KATK6MJF40987KB2KSZQ6E027HQ0CPP73C9Y.rock-b-v1",
+      "points": 1959162693611,
+      "b_tokens": 19591.6269
+    },
+    {
+      "principal": "SP28MP1HQDJWQAFSQJN2HBAXBVP7H7THD1W2NYZVK.t11-wallet",
+      "points": 1695320729919,
+      "b_tokens": 16953.2073
+    },
+    {
+      "principal": "SP28MP1HQDJWQAFSQJN2HBAXBVP7H7THD1W2NYZVK.game-wager-v1",
+      "points": 606900000000,
+      "b_tokens": 6069.0
+    },
+    {
+      "principal": "SP22KATK6MJF40987KB2KSZQ6E027HQ0CPP73C9Y.b-fakfun-v1",
+      "points": 116413748946,
+      "b_tokens": 1164.1375
+    }
+  ],
+  "contract_principals_total_points": 103134196002961,
+  "hiro_live_9738858_checked_count": 42,
+  "hiro_live_9738858_mismatches": 0,
+  "buyback_txs_verified": [
+    {
+      "txid": "0x226bb01023814416b6560d81977cafc6b93ad3b4fb56661521b75ed73bfd0891",
+      "block_height": 9707943,
+      "tx_status": "success",
+      "fee_ustx": 80000,
+      "sbtc_sats_spent": 77000,
+      "b_units_received": 3753392346487541,
+      "b_tokens_received": 37533923.46487541
+    },
+    {
+      "txid": "0x370b92a7a1ccc0a7699f1b40367c53c7329f7616cf89a9e54c5b1a377540a726",
+      "block_height": 9707813,
+      "tx_status": "success",
+      "fee_ustx": 80000,
+      "sbtc_sats_spent": 82000,
+      "b_units_received": 8087785536427754,
+      "b_tokens_received": 80877855.36427754
+    },
+    {
+      "txid": "0xe6459c84a26ce8ec9e94556c72dd07c70f3445cb2d195df3c6023416c036a00f",
+      "block_height": 9707784,
+      "tx_status": "success",
+      "fee_ustx": 80000,
+      "sbtc_sats_spent": 45000,
+      "b_units_received": 10026806270762423,
+      "b_tokens_received": 100268062.70762424
+    },
+    {
+      "txid": "0x87427762c2a387b3f83b53829da9f4dc1744a5e444aa0de1cc32365f0d42da14",
+      "block_height": 9707743,
+      "tx_status": "success",
+      "fee_ustx": 60000,
+      "sbtc_sats_spent": 100000,
+      "b_units_received": 6738681006216167,
+      "b_tokens_received": 67386810.06216167
+    }
+  ],
+  "buyback_total_sats": 304000,
+  "buyback_total_b_units": 28606665159893885,
+  "terms_arithmetic": {
+    "recovered_sats": 6927171,
+    "buyback_sats": 304000,
+    "gas_stx": 2291.9,
+    "rate_sats_per_stx": 386,
+    "exact_gas_sats_unrounded": 884673.4,
+    "terms_gas_sats": 884673,
+    "terms_net_sats": 5738498,
+    "stated_net_sats": 5738498
+  },
+  "post_mortem_fetch_status": "fetched_4679_chars",
+  "post_mortem_snippet": "(function () { function show(label, err) { try { var msg = (err && (err.stack || err.message)) || String(err); var box = document.getElementById(\"__boot_error__\"); if (!box) { box = document.createElement(\"pre\"); box.id = \"__boot_error__\"; box.style.cssText = \"position:fixed;inset:0;z-index:99999;margin:0;padding:16px;\" + \"background:#111;color:#ff6b6b;font:12px/1.45 monospace;\" + \"white-space:pre-wrap;word-break:break-word;overflow:auto;\"; (document.body || document.documentElement).appendChild(box); } box.textContent = \"[\" + label + \"]\\n\" + msg + \"\\n\\nUA: \" + navigator.userAgent; } catch (e) {} } window.__bootError = show; window.addEventListener(\"error\", function (e) { show(\"error\", e.error || e.message); }); window.addEventListener(\"unhandledrejection\", function (e) { show(\"unhandledrejection\", e.reason); }); // Full floating devtools console when ?debug (or #debug, or // localStorage 'fak-debug'=1) is present \u2014 for inspecting inside // wallet WebViews where chrome://inspect isn't available. try { var on = /[?&#]debug\\b/.test(location.search + location.hash) || localStorage.getItem(\"fak-debug\") === \"1\"; if (on) { var s = document.createElement(\"script\"); s.src = \"https://cdn.jsdelivr.net/npm/eruda\"; s.onload = function () { try { window.eruda && window.eruda.init(); } catch (e) {} }; document.head.appendChild(s); } } catch (e) {} })(); fak.fun",
+  "hiro_sample_details": [
+    {
+      "role": "top10_voter",
+      "address": "SMAQBT70FCQQQZ56DJW0YKDY5SXPSN1KD8DJ8WPP",
+      "expected": 4352419915003188,
+      "hiro_9738858": 4352419915003188,
+      "match": true
+    },
+    {
+      "role": "top10_voter",
+      "address": "SPWK34YZPVW724K9C8NRZA6VT4YDA2PB5SSD1VYF",
+      "expected": 4150146976514883,
+      "hiro_9738858": 4150146976514883,
+      "match": true
+    },
+    {
+      "role": "top10_voter",
+      "address": "SP4BFY10R39WQKAB3HT2VADFEAR2JQN6VF7FHZ6B",
+      "expected": 3854968346636803,
+      "hiro_9738858": 3854968346636803,
+      "match": true
+    },
+    {
+      "role": "top10_voter",
+      "address": "SP17TWX4K4RXM54Y7E5EM4Z8449J9S626RQJDS9PX",
+      "expected": 3454643356377511,
+      "hiro_9738858": 3454643356377511,
+      "match": true
+    },
+    {
+      "role": "top10_voter",
+      "address": "SP2RPTD5Q3XZG1KTQYWT8FNEJ9Y7Z60659R6DAAP6",
+      "expected": 2991117112242216,
+      "hiro_9738858": 2991117112242216,
+      "match": true
+    },
+    {
+      "role": "top10_voter",
+      "address": "SP2S7VQN3HW9PRJGVH25DD42Y5RYA1EVE0K4T6V2R",
+      "expected": 2562912977842742,
+      "hiro_9738858": 2562912977842742,
+      "match": true
+    },
+    {
+      "role": "top10_voter",
+      "address": "SP3YEFH1QD78NDDM3AJDP83NA0G44SD0YYHDGN50W",
+      "expected": 2431668732779535,
+      "hiro_9738858": 2431668732779535,
+      "match": true
+    },
+    {
+      "role": "top10_voter",
+      "address": "SP2C72R5ZP035N7F6EC72P4AM314H8EJNB2R3B70J",
+      "expected": 2166801876811683,
+      "hiro_9738858": 2166801876811683,
+      "match": true
+    },
+    {
+      "role": "top10_voter",
+      "address": "SP1QZT85MFT8HBAG3XEK7K6QY4GGP3MSG5C3H9PQ1",
+      "expected": 1675647819026330,
+      "hiro_9738858": 1675647819026330,
+      "match": true
+    },
+    {
+      "role": "top10_voter",
+      "address": "SP260B53FBVFGPWE48QXZMJWP2QK9MYF47CFB7FYA",
+      "expected": 1662906045292902,
+      "hiro_9738858": 1662906045292902,
+      "match": true
+    },
+    {
+      "role": "bottom10_voter",
+      "address": "SPWKDKPZ3QDPQGDADWJ3EWPAP14CB1N1HDQ897W5",
+      "expected": 13800000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "bottom10_voter",
+      "address": "SPWTADE89XT1GC4WA3BRDRJ6YXWWM42CPN394WTD",
+      "expected": 13800000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "bottom10_voter",
+      "address": "SPXSWJHW5JWQYDS0ZJQJXVZ7KFB7M37VEM4M49NJ",
+      "expected": 13800000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "bottom10_voter",
+      "address": "SPXVJV807GEHG53436T3R1H72DCYHZK5YRPQHA41",
+      "expected": 13800000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "bottom10_voter",
+      "address": "SPYFC58Z8HK3VTYX5BHHNPYPZ8XT01ZR6X7G123Z",
+      "expected": 13800000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "bottom10_voter",
+      "address": "SPYHP3JCPMSPXXRAXW3GKHPZ215YX6N87HXGTD0V",
+      "expected": 13800000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "bottom10_voter",
+      "address": "SPYQ829C0KWNEVETW09C93CCBHV3AGM60AKS66AJ",
+      "expected": 13800000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "bottom10_voter",
+      "address": "SPZ5DJGRVZHXEEEYYGWEX84KQB8P69GC715ZRNW1",
+      "expected": 13800000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "bottom10_voter",
+      "address": "SPZEAG66TPKYBGV0GP8YVVRDNM8MHDA620MZSEP",
+      "expected": 13800000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "bottom10_voter",
+      "address": "SPZYD9RB13J0ZSD50F4SJX7WE6T4PKED7VQHY2X4",
+      "expected": 13800000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "contract_voter",
+      "address": "SP102V8P0F7JX67ARQ77WEA3D3CFB5XW39REDT0AM.executor-dao",
+      "expected": 84715136290299,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "contract_voter",
+      "address": "SP28MP1HQDJWQAFSQJN2HBAXBVP7H7THD1W2NYZVK.pandi-panda-wallet",
+      "expected": 6327721518140,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "contract_voter",
+      "address": "SP3EWCDA3V8HCP64CSETSNYXZ25WC4AJ95EC0ZEST.treasury",
+      "expected": 5328505885872,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "contract_voter",
+      "address": "SP22KATK6MJF40987KB2KSZQ6E027HQ0CPP73C9Y.b-welsh-v1",
+      "expected": 2385035136174,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "contract_voter",
+      "address": "SP22KATK6MJF40987KB2KSZQ6E027HQ0CPP73C9Y.rock-b-v1",
+      "expected": 1959162693611,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "contract_voter",
+      "address": "SP28MP1HQDJWQAFSQJN2HBAXBVP7H7THD1W2NYZVK.t11-wallet",
+      "expected": 1695320729919,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "contract_voter",
+      "address": "SP28MP1HQDJWQAFSQJN2HBAXBVP7H7THD1W2NYZVK.game-wager-v1",
+      "expected": 606900000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "contract_voter",
+      "address": "SP22KATK6MJF40987KB2KSZQ6E027HQ0CPP73C9Y.b-fakfun-v1",
+      "expected": 116413748946,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "below_cutoff",
+      "address": "SP2PY073SYRA5YCEMNV3R4TRQN247KZWS336RDYGA",
+      "expected": 8541626955,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "below_cutoff",
+      "address": "SP1058X5R8MGWX8GGG9P9979B0K58CHMHP8K84P6K",
+      "expected": 7000000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "below_cutoff",
+      "address": "SP10QJJ3M474A79HXMY67M29VRNCA6VT3FS8256BZ",
+      "expected": 7000000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "below_cutoff",
+      "address": "SP11RZR0VGX5SHEHJ4PNPGWQ1MV7183K18JAFV333",
+      "expected": 7000000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "below_cutoff",
+      "address": "SP11WTQPF4WX1RT0Y2DN1XZKBN8QY6N17A1W09R39",
+      "expected": 7000000000,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "excluded_nonzero",
+      "address": "SP2SD2W4AQF4G6AA8HH0WV5HAHRP2KY2P0ZZDDGWC",
+      "expected": 28656665160978129,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "excluded_nonzero",
+      "address": "SP102V8P0F7JX67ARQ77WEA3D3CFB5XW39REDT0AM.amm-vault-v2-01",
+      "expected": 9777774507832645,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "excluded_nonzero",
+      "address": "SM2JTZ2DHHQFS6J3KVFTPCV72MCN0C03J2ZH6K039",
+      "expected": 8534634305719537,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "excluded_nonzero",
+      "address": "SP22PWGQRHTTYS3V22EP2FZ98NNN4R5JTK0NW82F2",
+      "expected": 1110798084437217,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "excluded_nonzero",
+      "address": "SP22A5S8P4F56H6ND2XZDSYTJ3VWXP8BERX2CGG2E",
+      "expected": 1060798082290393,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "excluded_nonzero",
+      "address": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.b-faktory-pool",
+      "expected": 255831133010580,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "excluded_nonzero",
+      "address": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22",
+      "expected": 39595545403605,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "excluded_nonzero",
+      "address": "SP1202DRPN7M3EBS9G0ZFZG8C1DD5Q7Q2RAF01TWR",
+      "expected": 37802684453092,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "role": "excluded_nonzero",
+      "address": "SP26PZG61DH667XCX51TZNBHXM4HG4M6B2HWVM47V",
+      "expected": 11506532829361,
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "timestamp_utc": "2026-12-17T19:27:01Z",
+  "prim_benchmarks": {
+    "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "python_version": "3.14.1",
+    "cryptography_version": "50.0.0",
+    "distinct_p521_sigs_generated_same_msg": 500,
+    "distinct_p521_sigs_unique": 500,
+    "minicache_hit_rate_on_distinct_nonces": 0.0,
+    "p521_verify_us": 2986.01,
+    "secp256k1_verify_us": 725.86,
+    "p521_vs_secp256k1_per_sig_ratio": 4.11,
+    "p521_vs_secp256k1_per_byte_ratio_schnorr132_vs_64": 1.99,
+    "openssl_sha256_single_call_ns": 1474.42,
+    "shrincs_ref_pk_bytes": 48,
+    "shrincs_ref_sf0_sig_bytes": 548,
+    "shrincs_ref_sf0_verified": true,
+    "shrincs_spec_sf_compressions_min_max": [
+      255,
+      509
+    ],
+    "shrincs_spec_sl_compressions_min_max": [
+      467,
+      2792
+    ]
+  },
+  "post200_minicache_block_packing": {
+    "p521_schnorr_132B_default": {
+      "sig_bytes": 132,
+      "pk_bytes": 67,
+      "script_len_bytes": 3061,
+      "input_witness_bytes": 135835,
+      "total_input_wu": 135999,
+      "wu_per_p521_verify": 136.272,
+      "sigops_budget_available_per_input_0xc2": 135885,
+      "full_998_inputs_in_4M_block": 29,
+      "partial_input_sigs": 408,
+      "total_distinct_p521_verifies_per_block": 29350,
+      "pre_cache_2dup_max_verifies_at_proportional_cost": 38834,
+      "naive_proportional_sigop_cost": 103,
+      "fraction_of_pre_cache_cpu_work_retained": 0.7558,
+      "single_input_wall_sec_measured": 2.98,
+      "full_block_1core_sec_measured": 87.639,
+      "full_block_2core_sec_measured": 43.82,
+      "full_block_4core_sec_measured": 21.91,
+      "required_0xc2_sigops_cost_for_3s_1core": 3984
+    },
+    "p521_schnorr_133B_hashtype": {
+      "sig_bytes": 133,
+      "pk_bytes": 67,
+      "script_len_bytes": 3061,
+      "input_witness_bytes": 136833,
+      "total_input_wu": 136997,
+      "wu_per_p521_verify": 137.272,
+      "sigops_budget_available_per_input_0xc2": 136883,
+      "full_998_inputs_in_4M_block": 29,
+      "partial_input_sigs": 194,
+      "total_distinct_p521_verifies_per_block": 29136,
+      "pre_cache_2dup_max_verifies_at_proportional_cost": 38461,
+      "naive_proportional_sigop_cost": 104,
+      "fraction_of_pre_cache_cpu_work_retained": 0.7575,
+      "single_input_wall_sec_measured": 2.98,
+      "full_block_1core_sec_measured": 87.0,
+      "full_block_2core_sec_measured": 43.5,
+      "full_block_4core_sec_measured": 21.75,
+      "required_0xc2_sigops_cost_for_3s_1core": 3984
+    },
+    "p521_ecdsa_der_139B_hashtype": {
+      "sig_bytes": 139,
+      "pk_bytes": 68,
+      "script_len_bytes": 3062,
+      "input_witness_bytes": 142822,
+      "total_input_wu": 142986,
+      "wu_per_p521_verify": 143.273,
+      "sigops_budget_available_per_input_0xc2": 142872,
+      "full_998_inputs_in_4M_block": 27,
+      "partial_input_sigs": 971,
+      "total_distinct_p521_verifies_per_block": 27917,
+      "pre_cache_2dup_max_verifies_at_proportional_cost": 36697,
+      "naive_proportional_sigop_cost": 109,
+      "fraction_of_pre_cache_cpu_work_retained": 0.7607,
+      "single_input_wall_sec_measured": 2.98,
+      "full_block_1core_sec_measured": 83.36,
+      "full_block_2core_sec_measured": 41.68,
+      "full_block_4core_sec_measured": 20.84,
+      "required_0xc2_sigops_cost_for_3s_1core": 3984
+    }
+  },
+  "post207_checksigmux_0xc2_verification": {
+    "64B_sighash_default_tested": 256,
+    "64B_sighash_default_passed_verbatim": 0,
+    "64B_failure_breakdown": {
+      "0xc2_step6_invalid_hashtype": 250,
+      "step2_bad_sig_len_63": 6
+    },
+    "65B_honest_nondefault_tested": 6,
+    "65B_honest_passed_verbatim": 0,
+    "65B_verbatim_details": {
+      "0x01": {
+        "valid": false,
+        "reason": "step6_sighash_mismatch_verified_against_ht_0x00"
+      },
+      "0x02": {
+        "valid": false,
+        "reason": "step6_sighash_mismatch_verified_against_ht_0x00"
+      },
+      "0x03": {
+        "valid": false,
+        "reason": "step6_sighash_mismatch_verified_against_ht_0x00"
+      },
+      "0x81": {
+        "valid": false,
+        "reason": "step6_sighash_mismatch_verified_against_ht_0x00"
+      },
+      "0x82": {
+        "valid": false,
+        "reason": "step6_sighash_mismatch_verified_against_ht_0x00"
+      },
+      "0x83": {
+        "valid": false,
+        "reason": "step6_sighash_mismatch_verified_against_ht_0x00"
+      }
+    },
+    "65B_honest_passed_after_fix": 6
+  }
+}
