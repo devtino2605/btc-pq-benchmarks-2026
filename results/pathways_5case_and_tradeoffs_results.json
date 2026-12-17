@@ -1,0 +1,159 @@
+{
+  "generated_at_utc": "2026-12-17T20:38:50Z",
+  "scheme_throughput_table_4m_wu": {
+    "P2TR_keypath_BIP340_today": {
+      "wu": 616,
+      "vbytes": 154.0,
+      "max_tx_4m": 6492,
+      "capacity_retention_pct": 100.0
+    },
+    "BIP360_P2MR_secp256k1_leaf": {
+      "base_bytes": 137,
+      "per_in_witness_bytes": 136,
+      "total_wu": 686,
+      "vbytes": 171.5,
+      "max_tx_per_4m_block": 5829,
+      "capacity_retention_pct": 89.79
+    },
+    "BIP360_P2MR_SHRINCS_stateful_548B": {
+      "base_bytes": 137,
+      "per_in_witness_bytes": 638,
+      "total_wu": 1188,
+      "vbytes": 297.0,
+      "max_tx_per_4m_block": 3366,
+      "capacity_retention_pct": 51.85
+    },
+    "BIP360_P2MR_ML_DSA_44_2420B": {
+      "base_bytes": 137,
+      "per_in_witness_bytes": 3778,
+      "total_wu": 4328,
+      "vbytes": 1082.0,
+      "max_tx_per_4m_block": 924,
+      "capacity_retention_pct": 14.23
+    },
+    "BIP360_P2MR_BGS_CC_stateless_3605B": {
+      "base_bytes": 137,
+      "per_in_witness_bytes": 3695,
+      "total_wu": 4245,
+      "vbytes": 1061.25,
+      "max_tx_per_4m_block": 942,
+      "capacity_retention_pct": 14.51
+    },
+    "BIP360_P2MR_SHRINCS_stateless_5777B": {
+      "base_bytes": 137,
+      "per_in_witness_bytes": 5867,
+      "total_wu": 6417,
+      "vbytes": 1604.25,
+      "max_tx_per_4m_block": 623,
+      "capacity_retention_pct": 9.6
+    },
+    "BIP360_P2MR_SLH_DSA_128s_7856B": {
+      "base_bytes": 137,
+      "per_in_witness_bytes": 7930,
+      "total_wu": 8480,
+      "vbytes": 2120.0,
+      "max_tx_per_4m_block": 471,
+      "capacity_retention_pct": 7.26
+    },
+    "NoFork_PQSB_P2WSH_bridge": {
+      "wu": 4556,
+      "vbytes": 1139.0,
+      "max_tx_4m": 877,
+      "capacity_retention_pct": 13.51
+    }
+  },
+  "activation_and_migration_timelines": {
+    "speedy_consensus_12mo": {
+      "bip_draft_date": "2027-01-31",
+      "activation_days": 365,
+      "activation_date": "2028-01-31",
+      "hww_ecosystem_readiness_lag_days": 90,
+      "exposed_16_7M_keys_25pct_share_done": "2029-01-08",
+      "full_utxo_unbatched_25pct_share_done": "2030-07-26",
+      "finishes_exposed_before_2030_cnsa": true,
+      "finishes_exposed_before_ali_oct2030": true
+    },
+    "segwit_pace_612d": {
+      "bip_draft_date": "2027-01-31",
+      "activation_days": 612,
+      "activation_date": "2028-10-04",
+      "hww_ecosystem_readiness_lag_days": 90,
+      "exposed_16_7M_keys_25pct_share_done": "2029-09-12",
+      "full_utxo_unbatched_25pct_share_done": "2031-03-30",
+      "finishes_exposed_before_2030_cnsa": true,
+      "finishes_exposed_before_ali_oct2030": true
+    },
+    "taproot_pace_665d": {
+      "bip_draft_date": "2027-01-31",
+      "activation_days": 665,
+      "activation_date": "2028-11-26",
+      "hww_ecosystem_readiness_lag_days": 90,
+      "exposed_16_7M_keys_25pct_share_done": "2029-11-04",
+      "full_utxo_unbatched_25pct_share_done": "2031-05-22",
+      "finishes_exposed_before_2030_cnsa": true,
+      "finishes_exposed_before_ali_oct2030": true
+    },
+    "contentious_tripwire_freeze_1095d": {
+      "bip_draft_date": "2027-01-31",
+      "activation_days": 1095,
+      "activation_date": "2030-01-30",
+      "hww_ecosystem_readiness_lag_days": 90,
+      "exposed_16_7M_keys_25pct_share_done": "2031-01-07",
+      "full_utxo_unbatched_25pct_share_done": "2032-07-25",
+      "finishes_exposed_before_2030_cnsa": false,
+      "finishes_exposed_before_ali_oct2030": false
+    }
+  },
+  "ten_pairwise_case_interactions": [
+    {
+      "pair": "signatures <-> migration",
+      "relation": "DEPENDS_ON & CONFLICTS_ON_STEADY_STATE_CAPACITY",
+      "quant_metric": "Gen-1 EC->P2MR sweep is scheme-independent (678 WU unbatched / ~292 WU batched), but Gen-2 PQ spending cuts 4M-WU throughput to 49.4% (SHRINCS stateful 548B, 3,204 tx/blk), 13.7% (ML-DSA-44, 886 tx/blk), 9.6% (SHRINCS stateless 5,777B, 623 tx/blk), or 7.2% (SLH-DSA-128s, 469 tx/blk), crowding out ongoing migration blocks."
+    },
+    {
+      "pair": "signatures <-> legacy",
+      "relation": "DEPENDS_ON",
+      "quant_metric": "BIP-361 Phase A (disallow new vulnerable outputs) and Phase C (zk-STARK BIP-39/BIP-32 seed-phrase rescue) cannot activate until consensus defines a canonical quantum-safe destination output & PQ verifier (e.g., BIP-360 P2MR + SHRINCS/SLH-DSA), and SLH-DSA-128s exceeds CHECKSIGMUX's 6,000B stack cap (7,856B) without raising MAX_STACK_ELEMENT_SIZE."
+    },
+    {
+      "pair": "signatures <-> no-fork",
+      "relation": "CONFLICTS_ON_SCRIPT_PORTABILITY",
+      "quant_metric": "Mainnet PQSB-segwit (1,060-1,182 vB in P2WSH, ~59-88b Grover security) relies on variable-length DER ECDSA grinding and cannot execute inside BIP-342/P2MR tapscript leaves (which enforce 64/65B Schnorr), making PQSB a non-portable vault stopgap that requires a second on-chain spend into P2MR."
+    },
+    {
+      "pair": "signatures <-> tradeoffs",
+      "relation": "DEPENDS_ON & CONFLICTS_ON_REVIEW_VS_SIZE",
+      "quant_metric": "NIST FIPS 204 ML-DSA-44 (Category 2, 13.7% capacity) introduces lattice hardness assumptions, FIPS 205 SLH-DSA-128s (Category 1, 7,856B) cuts capacity to 7.2%, while BIP-363 SHRINCS (548B-5,777B, 2^58 WIP proof conjecture, 319 FXMSS tree shapes missing from BIP-39 seeds) trades standardization and hardware-wallet state safety for 49.4% stateful capacity."
+    },
+    {
+      "pair": "migration <-> legacy",
+      "relation": "CONFLICTS_ON_DEADLINE_AND_THROTTLE_RATE",
+      "quant_metric": "BIP-361's 3+2-year freeze deadline conflicts with unbatched tail migration (173.2M UTXOs = 815.6 days at 25% block share; 85.1M UTXOs <1,000 sats become uneconomical above 15 sat/vB), while Hourglass V2's 1-P2PK-input/block cap forces >=43,000 blocks (~299 days) just to drain the ~43k P2PK UTXOs (~1.72M BTC)."
+    },
+    {
+      "pair": "migration <-> no-fork",
+      "relation": "DEPENDS_ON",
+      "quant_metric": "Pre-fork hash-only hygiene (fresh P2WPKH, zero address reuse, migrating 198,106 BTC out of P2TR and ~4.99M BTC out of reused addresses) shrinks the immediately exposed at-rest set (~6.96M BTC), but every pre-P2MR consolidation tx consumes classical block space twice (once pre-fork into P2WPKH, once post-fork into P2MR)."
+    },
+    {
+      "pair": "migration <-> tradeoffs",
+      "relation": "DEPENDS_ON (MOST_BINDING_CRITICAL_PATH)",
+      "quant_metric": "Under arXiv:2612.13694 (21s post-key recovery across 13 quantum- or 37 classically-networked primed machines, 96.56% k=1 / 99.94% k=2 theft), all 13.00M hash-hidden BTC become vulnerable in flight; thus EC->P2MR migration MUST finish before on-spend CRQC arrival, or else require 2-tx commit-reveal (~2x chain load)."
+    },
+    {
+      "pair": "legacy <-> no-fork",
+      "relation": "CONFLICTS_UNDER_BIP361_PHASE_A_B",
+      "quant_metric": "BIP-361 Phase A bans creating new non-PQ outputs (halting new P2WSH PQSB locks and P2WPKH hash-hygiene receives), and Phase B invalidates classical ECDSA/Schnorr witnesses unless wrapped in a PQ rescue proof, stranding any unspent PQSB P2WSH vault not migrated beforehand."
+    },
+    {
+      "pair": "legacy <-> tradeoffs",
+      "relation": "CONFLICTS_ON_CONSENSUS_ACTIVATION_DELAY",
+      "quant_metric": "Bundling non-opt-in ECC freezes/Tripwires (BIP-361 Phase B or Delving t/3338 Tripwire affecting ~1.72M P2PK BTC incl. ~1.1M Satoshi-era coins) risks stretching activation from Taproot's 665 days to >=1,095 days (pushing completion past 2030-2031), whereas separating legacy sunset from P2MR+PQ activation unblocks voluntary migration."
+    },
+    {
+      "pair": "no-fork <-> tradeoffs",
+      "relation": "DEPENDS_ON_THREAT_MODEL_REGIME",
+      "quant_metric": "No-fork hash hiding (OpalJaguar lead_0mxao3on320f73ff5c54f6c10) and secret xpubs (lead_0mxatnetrc9eeefab398a1c8d) buy zero-consensus-delay protection against at-rest/classical breaks today, but drop from ~100% protection to 3.44% survival (96.56% theft) the day a 21s on-spend fleet comes online."
+    }
+  ]
+}

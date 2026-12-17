@@ -1,0 +1,39 @@
+{
+  "timestamp_utc": "2026-12-17T20:39:46.400Z",
+  "node_version": "v24.19.0",
+  "openssl_version": "3.5.7",
+  "cpu_model": "Intel(R) Core(TM) i5-10500H CPU @ 2.50GHz",
+  "cpu_cores": 12,
+  "curves": {
+    "secp256k1": {
+      "curve": "secp256k1",
+      "iters": 2000,
+      "okCount": 2000,
+      "sign_us": 1085.066,
+      "verify_us": 877.973,
+      "avg_der_sig_bytes": 70.99,
+      "raw_schnorr_sig_bytes": 64,
+      "verify_ns_per_raw_sig_byte": 13718.33
+    },
+    "secp384r1_P384": {
+      "curve": "secp384r1",
+      "iters": 2000,
+      "okCount": 2000,
+      "sign_us": 2002.351,
+      "verify_us": 1648.703,
+      "avg_der_sig_bytes": 102.97,
+      "raw_schnorr_sig_bytes": 96,
+      "verify_ns_per_raw_sig_byte": 17173.99
+    },
+    "secp521r1_P521": {
+      "curve": "secp521r1",
+      "iters": 1500,
+      "okCount": 1500,
+      "sign_us": 4357.595,
+      "verify_us": 3380.683,
+      "avg_der_sig_bytes": 138.5,
+      "raw_schnorr_sig_bytes": 132,
+      "verify_ns_per_raw_sig_byte": 25611.24
+    }
+  }
+}
