@@ -1,0 +1,202 @@
+{
+  "repo_commit": "a34cc8c",
+  "clarity_7_simnet_tests": {
+    "runner": "vitest v5.1.2 + @hirosystems/clarinet-sdk (Clarity 7, epoch latest)",
+    "tests_passed": 4,
+    "tests_failed": 0,
+    "f1_initialize_pool_print_underflow": {
+      "location": "contracts/fakfun-faktory-pool-v3.clar:373",
+      "expression": "extra-token: (- token-amount seed)",
+      "call_args": {
+        "seed": 100000,
+        "token_amount": 99999
+      },
+      "vm_error": "Runtime(ArithmeticUnderflow, [_native_:special_print, _native_:special_tuple, _native_:native_sub])"
+    },
+    "f2_unscaled_lp_precision_leak": {
+      "locations": [
+        "contracts/fakfun-faktory-pool-v3.clar:72,306,322,362",
+        "contracts/fakfun-single-faktory.clar:24,89,115"
+      ],
+      "regimes": [
+        {
+          "regime": "1x_open",
+          "reserve_sbtc": 1587512,
+          "lp_supply_unscaled": 1587512,
+          "sats_per_raw_lp": 1.0,
+          "min_deposit_u20_sats": 20,
+          "test_lp_u24_sbtc_deposited": 24,
+          "sbtc_returned_unscaled_u14": 14,
+          "sbtc_returned_u6_scaled": 14,
+          "leaked_sats_sbtc_leg": 0,
+          "leaked_total_2leg_sats_equiv": 0,
+          "effective_user_share_pct": 58.333
+        },
+        {
+          "regime": "10x_simnet_vitest_verified",
+          "reserve_sbtc": 999100,
+          "lp_supply_unscaled": 100000,
+          "sats_per_raw_lp": 9.991,
+          "min_deposit_u20_sats": 200,
+          "test_lp_u24_sbtc_deposited": 240,
+          "sbtc_returned_unscaled_u14": 139,
+          "sbtc_returned_u6_scaled": 143,
+          "leaked_sats_sbtc_leg": 4,
+          "leaked_total_2leg_sats_equiv": 8,
+          "effective_user_share_pct": 57.917
+        },
+        {
+          "regime": "10x_mainnet_rescue_seed",
+          "reserve_sbtc": 15875120,
+          "lp_supply_unscaled": 1587512,
+          "sats_per_raw_lp": 10.0,
+          "min_deposit_u20_sats": 200,
+          "test_lp_u24_sbtc_deposited": 240,
+          "sbtc_returned_unscaled_u14": 140,
+          "sbtc_returned_u6_scaled": 144,
+          "leaked_sats_sbtc_leg": 4,
+          "leaked_total_2leg_sats_equiv": 8,
+          "effective_user_share_pct": 58.333
+        },
+        {
+          "regime": "50x_mainnet_rescue_seed",
+          "reserve_sbtc": 79375600,
+          "lp_supply_unscaled": 1587512,
+          "sats_per_raw_lp": 50.0,
+          "min_deposit_u20_sats": 1000,
+          "test_lp_u24_sbtc_deposited": 1200,
+          "sbtc_returned_unscaled_u14": 700,
+          "sbtc_returned_u6_scaled": 720,
+          "leaked_sats_sbtc_leg": 20,
+          "leaked_total_2leg_sats_equiv": 40,
+          "effective_user_share_pct": 58.333
+        },
+        {
+          "regime": "100x_mainnet_rescue_seed",
+          "reserve_sbtc": 158751200,
+          "lp_supply_unscaled": 1587512,
+          "sats_per_raw_lp": 100.0,
+          "min_deposit_u20_sats": 2000,
+          "test_lp_u24_sbtc_deposited": 2400,
+          "sbtc_returned_unscaled_u14": 1400,
+          "sbtc_returned_u6_scaled": 1440,
+          "leaked_sats_sbtc_leg": 40,
+          "leaked_total_2leg_sats_equiv": 80,
+          "effective_user_share_pct": 58.333
+        }
+      ]
+    },
+    "f3_zero_output_ft_transfer_aborts": {
+      "locations": [
+        "contracts/fakfun-faktory-pool-v3.clar:108-117",
+        "contracts/fakfun-faktory-pool-v3.clar:153-163"
+      ],
+      "buy_2_sats_min0_result": "(err u3)",
+      "sell_30_fakfun_1sat_gross_min0_quote": {
+        "amount_out": 1,
+        "fee": 1,
+        "user_out": 0
+      },
+      "sell_30_fakfun_1sat_gross_min0_result": "(err u3)"
+    }
+  },
+  "f4_mainnet_smart_wallet_audit": {
+    "total_smart_wallets": 6,
+    "total_mint_units": 86417820297394,
+    "uninitialized_zero_sbtc_zero_stx_passkey_only": "SP1G655MB1JVQ5FBE2JJ3E01HEA6KBM4H39F5EW63.peptoshi-wallet",
+    "all_6_recovery_address_set_to_burn": true,
+    "wallets": [
+      {
+        "contract": "SPV9K21TBFAK4KNRJXF5DFP8N7W46G4V9RCJDC22.raccoon-wallet",
+        "token_line": 241,
+        "mint_units": 63694535684691,
+        "mint_fakfun": 636945.35684691,
+        "stx_ustx": 0,
+        "sbtc_sats": 39042,
+        "is_initialized": true,
+        "owner_is_burn": false,
+        "recovery_is_burn": true,
+        "wallet_core_whitelisted": true
+      },
+      {
+        "contract": "SP28MP1HQDJWQAFSQJN2HBAXBVP7H7THD1W2NYZVK.pandi-panda-wallet",
+        "token_line": 252,
+        "mint_units": 22657008438688,
+        "mint_fakfun": 226570.08438688,
+        "stx_ustx": 0,
+        "sbtc_sats": 2920,
+        "is_initialized": true,
+        "owner_is_burn": false,
+        "recovery_is_burn": true,
+        "wallet_core_whitelisted": true
+      },
+      {
+        "contract": "SP28MP1HQDJWQAFSQJN2HBAXBVP7H7THD1W2NYZVK.rafshitoshi-wallet",
+        "token_line": 292,
+        "mint_units": 63976174015,
+        "mint_fakfun": 639.76174015,
+        "stx_ustx": 102989100,
+        "sbtc_sats": 201,
+        "is_initialized": true,
+        "owner_is_burn": false,
+        "recovery_is_burn": true,
+        "wallet_core_whitelisted": true
+      },
+      {
+        "contract": "SP1G655MB1JVQ5FBE2JJ3E01HEA6KBM4H39F5EW63.thommy-wallet",
+        "token_line": 331,
+        "mint_units": 1800000000,
+        "mint_fakfun": 18.0,
+        "stx_ustx": 0,
+        "sbtc_sats": 10,
+        "is_initialized": true,
+        "owner_is_burn": false,
+        "recovery_is_burn": true,
+        "wallet_core_whitelisted": true
+      },
+      {
+        "contract": "SP1G655MB1JVQ5FBE2JJ3E01HEA6KBM4H39F5EW63.lunatic-wallet",
+        "token_line": 346,
+        "mint_units": 400000000,
+        "mint_fakfun": 4.0,
+        "stx_ustx": 0,
+        "sbtc_sats": 8820,
+        "is_initialized": true,
+        "owner_is_burn": false,
+        "recovery_is_burn": true,
+        "wallet_core_whitelisted": true
+      },
+      {
+        "contract": "SP1G655MB1JVQ5FBE2JJ3E01HEA6KBM4H39F5EW63.peptoshi-wallet",
+        "token_line": 355,
+        "mint_units": 100000000,
+        "mint_fakfun": 1.0,
+        "stx_ustx": 0,
+        "sbtc_sats": 0,
+        "is_initialized": false,
+        "owner_is_burn": true,
+        "recovery_is_burn": true,
+        "wallet_core_whitelisted": true
+      }
+    ]
+  },
+  "baseline_accounting_verified": {
+    "snapshot_block": 9739963,
+    "eligible_holders": 257,
+    "toHolders_units": 27848022615559933,
+    "held_1to1_units": 24175190651817576,
+    "lp_credits_units": 2472831963742357,
+    "presale_credits_units": 1200000000000000,
+    "excluded_units": 75824809348182424,
+    "supply_check_exact": 100000000000000000,
+    "reentry_sellers": 27,
+    "reentry_max_fakfun_units": 57464814856315253,
+    "reentry_sats_due": 6800724,
+    "reentry_ustx_due": 715735952,
+    "pre_hack_reserves_block_9642397": {
+      "dx_sats": 13636298,
+      "dy_fakfun_units": 34377316548982242,
+      "dk_lp": 26523219
+    }
+  }
+}

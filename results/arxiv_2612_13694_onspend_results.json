@@ -1,5 +1,5 @@
 {
-  "benchmark_timestamp_utc": "2026-12-17T20:34:37Z",
+  "benchmark_timestamp_utc": "2026-12-17T21:24:00Z",
   "circuit_and_fleet_verification": {
     "window_w": 16,
     "toffoli_latency_us": 15.0,
@@ -125,26 +125,26 @@
   "empirical_secp256k1_38d_lattice_cvp": {
     "n_37_fleet": {
       "n_runs": 37,
-      "trials": 25,
-      "successes": 13,
-      "success_rate": 0.52,
-      "prekey_lll_median_ms": 17364.427,
-      "postkey_babai_median_ms": 4.273
+      "trials": 40,
+      "successes": 21,
+      "success_rate": 0.525,
+      "prekey_lll_median_ms": 63690.864,
+      "postkey_babai_median_ms": 4.26
     },
     "n_33_qunundrum_analytic": {
       "n_runs": 33,
-      "trials": 20,
-      "successes": 11,
-      "success_rate": 0.55,
-      "prekey_lll_median_ms": 15592.052,
-      "postkey_babai_median_ms": 3.818
+      "trials": 30,
+      "successes": 14,
+      "success_rate": 0.4667,
+      "prekey_lll_median_ms": 42392.764,
+      "postkey_babai_median_ms": 3.424
     },
     "n_25_underprovisioned": {
       "n_runs": 25,
-      "trials": 15,
-      "successes": 5,
-      "success_rate": 0.3333,
-      "prekey_lll_median_ms": 6289.438,
+      "trials": 20,
+      "successes": 10,
+      "success_rate": 0.5,
+      "prekey_lll_median_ms": 15822.949,
       "postkey_babai_median_ms": 2.033
     },
     "volume_quotient_log2_curve": {
