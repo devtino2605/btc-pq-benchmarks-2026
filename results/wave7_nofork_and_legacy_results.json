@@ -1,0 +1,135 @@
+{
+  "generated_at_utc": "2026-12-17T21:42:19.684279+00:00",
+  "nofork_tx_benchmarks": {
+    "p2wpkh_1in_2out": {
+      "base_bytes": 125,
+      "witness_bytes": 110,
+      "total_bytes": 235,
+      "wu": 610,
+      "vbytes_exact": 152.5,
+      "vbytes_ceil": 153,
+      "txid": "0edc804bd297bc18eef322add1287791ce472d439ff2b1dddf1441f72fb9a69e",
+      "wtxid": "5eecddeca1acd07f8685e19c7b5aa2e9be4da591c88dba44d115cdff67530a42",
+      "raw_hex_prefix": "0200000000010144f90ab508223284f0a4764b0ba19a24368fa7e1ae39db207208cb7f884078dd0000000000fdffffff02905f0100000000001600144045ff3c"
+    },
+    "p2wsh_naive_hash_only_honest": {
+      "base_bytes": 125,
+      "witness_bytes": 72,
+      "total_bytes": 197,
+      "wu": 572,
+      "vbytes_exact": 143.0,
+      "vbytes_ceil": 143,
+      "txid": "fe3bcccc80404b70ff5d581c48f21277763f12271f8be49b5c158157a4bb5e12",
+      "wtxid": "cba4d068ab234d03f647ed2bb3f37c881dac0973f1647a365879a9a18dac17f6",
+      "raw_hex_prefix": "0200000000010144f90ab508223284f0a4764b0ba19a24368fa7e1ae39db207208cb7f884078dd0100000000fdffffff02905f0100000000001600144045ff3c"
+    },
+    "p2wsh_naive_hash_only_rbf_theft": {
+      "base_bytes": 82,
+      "witness_bytes": 72,
+      "total_bytes": 154,
+      "wu": 400,
+      "vbytes_exact": 100.0,
+      "vbytes_ceil": 100,
+      "txid": "6065de145416541471740cd3e4a9f443218878777ccc4383df284aba37e43008",
+      "wtxid": "2504361cae150aa46db1a8d968861ab6686cc125c302aebb11948e2923ae4d7d",
+      "raw_hex_prefix": "0200000000010144f90ab508223284f0a4764b0ba19a24368fa7e1ae39db207208cb7f884078dd0100000000fdffffff01187301000000000016001457394708"
+    },
+    "naive_hash_only_script_checks": {
+      "honest_valid": true,
+      "mempool_watcher_rbf_theft_valid": true,
+      "verdict": "UNSAFE: without OP_CHECKSIG sighash output binding, any mempool watcher copies preimage and replaces vout via BIP-125 RBF."
+    },
+    "p2wsh_hash_plus_oneshot_key_1in_2out": {
+      "base_bytes": 125,
+      "witness_bytes": 180,
+      "total_bytes": 305,
+      "wu": 680,
+      "vbytes_exact": 170.0,
+      "vbytes_ceil": 170,
+      "txid": "22ac6031a1850ec4792316795c523207ccfca53c4bb1f60048ae006857d47603",
+      "wtxid": "8b694b57eab9195b1d7d8fa3a2b5f62da3869cd555028f2c99d3e7fa392eeb86",
+      "raw_hex_prefix": "0200000000010144f90ab508223284f0a4764b0ba19a24368fa7e1ae39db207208cb7f884078dd0200000000fdffffff02905f0100000000001600144045ff3c"
+    },
+    "hash_plus_key_script_checks": {
+      "both_sig_and_preimage_valid": true,
+      "preimage_only_rejected": true,
+      "key_only_rejected": true,
+      "mempool_watcher_forged_output_rejected": true,
+      "vbyte_overhead_vs_p2wpkh": 17.5
+    },
+    "p2wsh_64chain_wots_pqsb_policy_compliant_reveal": {
+      "base_bytes": 125,
+      "witness_bytes": 4362,
+      "total_bytes": 4487,
+      "wu": 4862,
+      "vbytes_exact": 1215.5,
+      "vbytes_ceil": 1216,
+      "txid": "6b0fefdeac40999e80f9d5e8f8c3e6c49eb7f2884daa1264f5c9b839aade031d",
+      "wtxid": "e27b466350cf981dff3ef0b2056c7d292500839eba1c4ef280ddcb43ce2fd924",
+      "raw_hex_prefix": "0200000000010144f90ab508223284f0a4764b0ba19a24368fa7e1ae39db207208cb7f884078dd0300000000fdffffff02905f0100000000001600144045ff3c",
+      "witness_script_bytes": 2244,
+      "p2wsh_policy_3600B_script_ok": true,
+      "p2wsh_policy_201_ops_ok": true,
+      "p2wsh_policy_100_stack_items_ok": true,
+      "vbyte_multiple_vs_p2wpkh": 7.97
+    },
+    "batch_100_p2wpkh_to_1_p2wsh_consolidation": {
+      "total_vbytes": 6853.5,
+      "vbytes_per_input": 68.53,
+      "fee_sats_at_2_sat_vb": 13707
+    }
+  },
+  "onspend_quantum_exposure": {
+    "arxiv_2612_13694_fleet_20_95s_k1_pct": 96.57,
+    "arxiv_2612_13694_fleet_20_95s_k2_pct": 99.94,
+    "arxiv_2612_13694_with_12s_p2p_lag_32_95s_k1_pct": 94.66,
+    "babbush_single_machine_292s_k1_pct": 61.47
+  },
+  "legacy_census_reconciliation": {
+    "project_eleven_blk_936882": {
+      "total_exposed_btc": 6909255,
+      "reused_hashed_btc": 4994044,
+      "p2pk_btc": 1716814,
+      "p2tr_btc": 198106,
+      "distinct_addresses": 13900000
+    },
+    "utxo_census_blk_975019_duncan0k_aws": {
+      "total_exposed_utxos": 100367587,
+      "distinct_exposed_keys": 16738135,
+      "total_exposed_btc": 7163412,
+      "p2pk_utxos": 44875,
+      "p2pk_distinct_keys": 38114,
+      "p2pk_btc": 1707968.79,
+      "p2pk_50btc_coinbase_share_pct": 98.0,
+      "patoshi_attributed_p2pk_btc_est": 1096000,
+      "p2tr_btc_est": 211400,
+      "reused_hashed_btc": 5244043.21
+    },
+    "chainquery_blk_978029": {
+      "total_revealed_incl_reuse_btc": 7223596,
+      "structural_only_p2pk_p2tr_multisig_btc": 1931000
+    }
+  },
+  "legacy_hourglass_and_sunset_math": {
+    "hourglass_v2_1btc_per_block": {
+      "cap_rule": "1.0 BTC max P2PK input value per block",
+      "Note_50btc_utxo_incompatibility": "98% of P2PK supply sits in indivisible 50-BTC coinbase UTXOs; strict 1 BTC/block input-value cap deadlocks 50-BTC UTXOs unless defined as 1 P2PK input/50 blocks or 1 P2PK UTXO/block!",
+      "effective_blocks_at_1btc_avg": 1707969,
+      "years_to_full_drain": 32.47,
+      "drained_in_5yr_phase_b_window_btc": 262980.0,
+      "stranded_if_frozen_at_5yr_pct": 84.6
+    },
+    "hourglass_1_utxo_per_block": {
+      "cap_rule": "1 P2PK input per block (~50 BTC max coinbase UTXO)",
+      "blocks_to_full_drain": 44875,
+      "days_to_full_drain": 311.63,
+      "max_daily_sell_pressure_btc": 7200
+    },
+    "our_proposed_1_utxo_per_6_blocks_hourly_throttle": {
+      "cap_rule": "1 P2PK input per 6-block epoch (~50 BTC/hour = <=1,200 BTC/day, ~0.83% of daily BTC spot volume, zero freeze/confiscation)",
+      "blocks_to_full_drain": 269250,
+      "years_to_full_drain": 5.12,
+      "max_daily_supply_flow_btc": 1200
+    }
+  }
+}

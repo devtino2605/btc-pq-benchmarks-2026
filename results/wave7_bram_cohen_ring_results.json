@@ -1,0 +1,228 @@
+{
+  "generated_at_utc": "2026-12-18T01:51:05.422335+00:00",
+  "layered_ring_repo_commit": "f879f214997e0a8a33397d1c5a510745e28b4f25",
+  "sphincs_parameters_commit": "b84af7a921639217e6f5e3368294bca5facd735a",
+  "final_nums_byte_identical_to_stored_results": true,
+  "final_nums_live_stdout": "RING m=1019 D=44 c=6 g=5 E=12 h=37 ht=(37, 4, 16, 2, 225): N/block 1190 first-use 145.9\n   curve {1: 145.9, 2: 129.5, 4: 123.8, 8: 117.1, 16: 108.9, 32: 98.9, 64: 86.1, 128: 67.9}\n   bits before retry 113.60  retry bits 15.40 (43,141 tries)  ring build 323,022  tree sign 1,316,732  total sign 1,682,902 = 0.986x\n   verify 1406 = 0.891x   size 3429  tree part 2544  bottom key 884  values 55\nsame set with three signatures tracked:\nRING m=1019 D=44 c=6 g=5 E=12 h=37 ht=(37, 4, 16, 2, 225): N/block 1190 first-use 145.9\n   curve {1: 145.9, 2: 129.5, 4: 123.6, 8: 116.7, 16: 108.4, 32: 98.1, 64: 85.2, 128: 67.1}\n   bits before retry 113.06  retry bits 15.94 (62,676 tries)  ring build 323,022  tree sign 1,316,732  total sign 1,702,437 = 0.997x\n   verify 1406 = 0.891x   size 3429  tree part 2544  bottom key 884  values 55\nRING m=16381 D=44 c=4 g=5 E=8 h=33 ht=(33, 3, 64, 0, 985): N/block 320 first-use 132.9\n   curve {1: 132.9, 2: 130.9, 4: 128.7, 8: 126.2, 16: 123.3, 32: 119.8, 64: 115.3, 128: 109.7}\n   bits before retry 109.57  retry bits 19.43 (707,843 tries)  ring build 3,718,486  tree sign 9,008,719  total sign 13,435,055 = 7.870x\n   verify 1570 = 0.995x   size 2561  tree part 1612  bottom key 948  values 59\nBGS 1x: fts {'size': 1060, 'sg': 340435, 'sv': 358} cover bits 128.013 retry bits 14.93\n   per-bucket curve (signatures in the same bucket) {1: 157.0, 2: 137.3, 4: 125.0, 8: 112.7, 16: 99.5, 32: 85.3}\n   per-key curve (signatures under the same bottom key) {1: 158.0, 2: 139.3, 4: 128.8, 8: 118.9, 16: 108.3, 32: 96.5, 64: 83.3}\n   total size 3605 sign 1657174 0.971 verify 1335 0.846 tree part 2544\nhypertree 1x: heights [10, 9, 9, 9] values/layer 30 attempts/layer 16285\nhypertree 8x: heights [11, 11, 11] values/layer 22 attempts/layer 105127 centre 686\nBIP {'size': 5776, 'kg': 292351, 'sg': 1707229, 'sv': 1578, 'sv_worst': 2792, 'cpb': 0.2731994459833795, 'cpb_worst': 0.48337950138504154}",
+  "script_verdicts": {
+    "final_nums": {
+      "exit_code": 0,
+      "elapsed_sec": 152.336,
+      "stdout_preview": "RING m=1019 D=44 c=6 g=5 E=12 h=37 ht=(37, 4, 16, 2, 225): N/block 1190 first-use 145.9\n   curve {1: 145.9, 2: 129.5, 4: 123.8, 8: 117.1, 16: 108.9, 32: 98.9, 64: 86.1, 128: 67.9}\n   bits before retry 113.60  retry bits 15.40 (43,141 tries)  ring build 323,022  tree sign 1,316,732  total sign 1,682,902 = 0.986x\n   verify 1406 = 0.891x   size 3429  tree part 2544  bottom key 884  values 55\nsame set with three signatures tracked:\nRING m=1019 D=44 c=6 g=5 E=12 h=37 ht=(37, 4, 16, 2, 225): N/block 1190 first-use 145.9\n   curve {1: 145.9, 2: 129.5, 4: 123.6, 8: 116.7, 16: 108.4, 32: 98.1, 64: 85.2,"
+    },
+    "ring_selftest": {
+      "exit_code": 0,
+      "elapsed_sec": 5.795,
+      "stdout_preview": "fast counter matches brute force on 1120 random histories\n"
+    },
+    "mult": {
+      "exit_code": 0,
+      "elapsed_sec": 0.233,
+      "stdout_preview": "p=1019: doubling (9, 1), tripling (6, 6), x5 (7, 6)\n  collision-free layers L, count of multipliers: [(2, 4), (3, 12), (4, 24), (5, 92), (6, 300), (7, 408), (8, 160), (9, 16)]\n  neighbour-free layers J, count of multipliers: [(1, 2), (2, 10), (3, 30), (4, 68), (5, 222), (6, 434), (7, 234), (8, 12), (9, 4)]\n  best by min(L, J): [(389, (9, 9)), (509, (9, 9)), (510, (9, 9)), (630, (9, 9)), (108, (9, 8)), (911, (9, 8)), (82, (8, 8)), (83, (8, 8))]\n  multipliers with the longest collision-free run: [(2, (9, 1)), (108, (9, 8)), (217, (9, 2)), (241, (9, 2)), (326, (9, 3)), (389, (9, 9)), (497, (9, 6)"
+    },
+    "validate": {
+      "exit_code": 0,
+      "elapsed_sec": 0.872,
+      "stdout_preview": "128s security bits @2^64: 133.75\nPORS+FP 128s coarse bits: 134.8\nBIP {'size': 5776, 'kg': 292351, 'sg': 1707229, 'sv': 1578, 'sv_worst': 2792, 'cpb': 0.2731994459833795, 'cpb_worst': 0.48337950138504154} bits 130.238\n128s size 7856\noctopus tau(mmax=135): [0.00036553805359980276] secs 0.13\nhypertree zc=0 matches repo\nF+C repo 5332 1614908 1428  mine 5332 1614908 1428\nw 16 zc 0 S 240 attempts 66\nw 16 zc 1 S 233 attempts 1035\nw 16 zc 2 S 225 attempts 16285\nw 16 zc 3 S 218 attempts 256266\nw 256 zc 0 S 2040 attempts 749\nw 256 zc 1 S 1913 attempts 185528\nw 256 zc 2 S 1785 attempts 45917984\nw 256 zc "
+    },
+    "check": {
+      "exit_code": 0,
+      "elapsed_sec": 29.459,
+      "stdout_preview": "BIP FORS(10,13) h=45       : 130.238\nA  FORS(10,13)+15 h=40     : 128.181\nB  PORS(10,2^14*10)+4 h=40 : 128.399\nfixed FORS(8,14)+14 h=45   : 128.424\nfixed PORS(10,12)+5 h=45   : 128.346\nany-v PORS(11,12)+5 h=42   : 128.549\nC  BGS h=40 cover bits 128.035 counter-exhaustion bits 140152.3 fts {'size': 868, 'sg': 419048, 'sv': 301}\nfixed BGS h=45 cover bits 128.014 counter-exhaustion bits 12985.7 fts {'size': 724, 'sg': 807974, 'sv': 251}\nany-v BGS h=36 cover bits 128.012 counter-exhaustion bits 105048.5 fts {'size': 1076, 'sg': 592789, 'sv': 366}\nrepo P+FP 4608 2863781 1162 mmax 108 | mine 4608 28"
+    },
+    "codes": {
+      "exit_code": 0,
+      "elapsed_sec": 17.642,
+      "stdout_preview": " g  c  E | bits/val  N bits | 2 sigs keep (bits)  net/step | 3 sigs | one sibling freed x\n 6  4 12 |   1.80   10.77 |   7.33  +0.22 |   8.84 |   24.5\n 6  4  9 |   1.71   10.28 |   6.48  +0.08 |   8.02 |   22.0\n 6  4  6 |   1.46    8.73 |   4.91  -0.18 |   6.34 |   14.0\n 6  4  4 |   1.16    6.98 |   3.52  -0.41 |   4.76 |    8.0\n 6  3  6 |   1.40    8.39 |   4.94  -0.18 |   6.32 |   10.6\n 6  2  6 |   1.19    7.14 |   4.77  -0.20 |   5.89 |    6.0\n 6  2  4 |   1.08    6.49 |   3.66  -0.39 |   4.82 |    5.3\n 6  2  3 |   0.94    5.64 |   2.83  -0.53 |   3.89 |    4.3\n 6  1  3 |   0.72    4.32 |   "
+    },
+    "test_coverage_batch": {
+      "exit_code": 0,
+      "elapsed_sec": 5.508,
+      "stdout_preview": ""
+    }
+  },
+  "p2mr_1in_2out_pricing_depth1_0xc2": {
+    "SHRINCS_stateful_min_548B_ref": {
+      "sig_bytes": 548,
+      "pk_bytes": 48,
+      "merkle_depth": 1,
+      "control_block_bytes": 33,
+      "leaf_script_bytes": 51,
+      "base_bytes": 137,
+      "witness_bytes_incl_marker": 640,
+      "wu": 1188,
+      "vbytes_exact": 297.0,
+      "vbytes_ceil": 297,
+      "max_tx_per_4m_wu_block": 3366,
+      "pct_of_p2tr_616wu_capacity": 51.85,
+      "multiple_of_stateful_shrincs_297vb": 1.0,
+      "fits_0xc2_6000B_stack_cap": true,
+      "headroom_under_6000B_cap_bytes": 5452
+    },
+    "SHRINCS_draft_stateless_5777B": {
+      "sig_bytes": 5777,
+      "pk_bytes": 48,
+      "merkle_depth": 1,
+      "control_block_bytes": 33,
+      "leaf_script_bytes": 51,
+      "base_bytes": 137,
+      "witness_bytes_incl_marker": 5869,
+      "wu": 6417,
+      "vbytes_exact": 1604.25,
+      "vbytes_ceil": 1605,
+      "max_tx_per_4m_wu_block": 623,
+      "pct_of_p2tr_616wu_capacity": 9.6,
+      "multiple_of_stateful_shrincs_297vb": 5.4,
+      "fits_0xc2_6000B_stack_cap": true,
+      "headroom_under_6000B_cap_bytes": 223
+    },
+    "BGS_CC_stateless_3605B": {
+      "sig_bytes": 3605,
+      "pk_bytes": 48,
+      "merkle_depth": 1,
+      "control_block_bytes": 33,
+      "leaf_script_bytes": 51,
+      "base_bytes": 137,
+      "witness_bytes_incl_marker": 3697,
+      "wu": 4245,
+      "vbytes_exact": 1061.25,
+      "vbytes_ceil": 1062,
+      "max_tx_per_4m_wu_block": 942,
+      "pct_of_p2tr_616wu_capacity": 14.51,
+      "multiple_of_stateful_shrincs_297vb": 3.57,
+      "fits_0xc2_6000B_stack_cap": true,
+      "headroom_under_6000B_cap_bytes": 2395
+    },
+    "Cohen_Ring_1x_3429B": {
+      "sig_bytes": 3429,
+      "pk_bytes": 48,
+      "merkle_depth": 1,
+      "control_block_bytes": 33,
+      "leaf_script_bytes": 51,
+      "base_bytes": 137,
+      "witness_bytes_incl_marker": 3521,
+      "wu": 4069,
+      "vbytes_exact": 1017.25,
+      "vbytes_ceil": 1018,
+      "max_tx_per_4m_wu_block": 982,
+      "pct_of_p2tr_616wu_capacity": 15.14,
+      "multiple_of_stateful_shrincs_297vb": 3.43,
+      "fits_0xc2_6000B_stack_cap": true,
+      "headroom_under_6000B_cap_bytes": 2571
+    },
+    "Cohen_Ring_8x_2561B": {
+      "sig_bytes": 2561,
+      "pk_bytes": 48,
+      "merkle_depth": 1,
+      "control_block_bytes": 33,
+      "leaf_script_bytes": 51,
+      "base_bytes": 137,
+      "witness_bytes_incl_marker": 2653,
+      "wu": 3201,
+      "vbytes_exact": 800.25,
+      "vbytes_ceil": 801,
+      "max_tx_per_4m_wu_block": 1249,
+      "pct_of_p2tr_616wu_capacity": 19.24,
+      "multiple_of_stateful_shrincs_297vb": 2.69,
+      "fits_0xc2_6000B_stack_cap": true,
+      "headroom_under_6000B_cap_bytes": 3439
+    }
+  },
+  "p2mr_1in_2out_pricing_depth1_no_keyflag": {
+    "SHRINCS_draft_stateless_5777B_noflag": {
+      "sig_bytes": 5777,
+      "pk_bytes": 48,
+      "merkle_depth": 1,
+      "control_block_bytes": 33,
+      "leaf_script_bytes": 50,
+      "base_bytes": 137,
+      "witness_bytes_incl_marker": 5868,
+      "wu": 6416,
+      "vbytes_exact": 1604.0,
+      "vbytes_ceil": 1604,
+      "max_tx_per_4m_wu_block": 623,
+      "pct_of_p2tr_616wu_capacity": 9.6,
+      "multiple_of_stateful_shrincs_297vb": 5.4,
+      "fits_0xc2_6000B_stack_cap": true,
+      "headroom_under_6000B_cap_bytes": 223
+    },
+    "BGS_CC_stateless_3605B_noflag": {
+      "sig_bytes": 3605,
+      "pk_bytes": 48,
+      "merkle_depth": 1,
+      "control_block_bytes": 33,
+      "leaf_script_bytes": 50,
+      "base_bytes": 137,
+      "witness_bytes_incl_marker": 3696,
+      "wu": 4244,
+      "vbytes_exact": 1061.0,
+      "vbytes_ceil": 1061,
+      "max_tx_per_4m_wu_block": 942,
+      "pct_of_p2tr_616wu_capacity": 14.51,
+      "multiple_of_stateful_shrincs_297vb": 3.57,
+      "fits_0xc2_6000B_stack_cap": true,
+      "headroom_under_6000B_cap_bytes": 2395
+    },
+    "Cohen_Ring_1x_3429B_noflag": {
+      "sig_bytes": 3429,
+      "pk_bytes": 48,
+      "merkle_depth": 1,
+      "control_block_bytes": 33,
+      "leaf_script_bytes": 50,
+      "base_bytes": 137,
+      "witness_bytes_incl_marker": 3520,
+      "wu": 4068,
+      "vbytes_exact": 1017.0,
+      "vbytes_ceil": 1017,
+      "max_tx_per_4m_wu_block": 983,
+      "pct_of_p2tr_616wu_capacity": 15.14,
+      "multiple_of_stateful_shrincs_297vb": 3.42,
+      "fits_0xc2_6000B_stack_cap": true,
+      "headroom_under_6000B_cap_bytes": 2571
+    },
+    "Cohen_Ring_8x_2561B_noflag": {
+      "sig_bytes": 2561,
+      "pk_bytes": 48,
+      "merkle_depth": 1,
+      "control_block_bytes": 33,
+      "leaf_script_bytes": 50,
+      "base_bytes": 137,
+      "witness_bytes_incl_marker": 2652,
+      "wu": 3200,
+      "vbytes_exact": 800.0,
+      "vbytes_ceil": 800,
+      "max_tx_per_4m_wu_block": 1249,
+      "pct_of_p2tr_616wu_capacity": 19.25,
+      "multiple_of_stateful_shrincs_297vb": 2.69,
+      "fits_0xc2_6000B_stack_cap": true,
+      "headroom_under_6000B_cap_bytes": 3439
+    }
+  },
+  "local_sha256_host_benchmark": {
+    "python_chained_sha256_per_sec": 536443.0,
+    "openssl_sha_ni_bulk_compressions_per_sec": 3932480.0
+  },
+  "signing_time_estimates": {
+    "draft_stateless_1x_compressions": 1707229,
+    "ring_8x_compressions": 13435892,
+    "laptop_x86_shani_1core_sec": {
+      "1x_draft_5777B": 1.042,
+      "1x_bgs_cc_3605B": 1.012,
+      "1x_ring_3429B": 1.027,
+      "8x_ring_2561B": 8.2
+    },
+    "laptop_portable_c_pqclean_1core_sec": {
+      "1x_draft_5777B": 0.263,
+      "8x_ring_2561B": 2.067
+    },
+    "hww_cortex_m4_168mhz_sw_sha256_trezor_t_sec": {
+      "1x_draft_5777B": 19.3,
+      "8x_ring_2561B": 152.0,
+      "8x_ring_2561B_minutes": 2.53
+    },
+    "hww_stm32u585_160mhz_hw_sha256_trezor_safe7_sec": {
+      "1x_draft_5777B": 1.17,
+      "8x_ring_2561B": 9.24
+    }
+  }
+}

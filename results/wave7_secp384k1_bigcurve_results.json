@@ -1,0 +1,85 @@
+{
+  "generated_at_utc": "2026-12-18T01:45:06.431177+00:00",
+  "secp384k1_repo_commit": "41a059df945280752bc9578a394bfcdfa5e3d534",
+  "checks_passed": 30,
+  "checks_total": 30,
+  "all_checks_passed": true,
+  "checks": {
+    "p_eq_2_384_minus_225114369": true,
+    "p_mod_12_eq_7": true,
+    "p_is_prime_64_mr": true,
+    "n_is_prime_64_mr": true,
+    "n_less_than_p": true,
+    "G_on_curve": true,
+    "GY_matches_sqrt_p_plus_1_div_4": true,
+    "n_times_G_is_infinity": true,
+    "nm1_times_G_is_neg_G": true,
+    "hasse_bound_satisfied": true,
+    "cofactor_exact_one_via_hasse_uniqueness": true,
+    "cm_discriminant_minus3_exact_4p_eq_t2_plus_3v2": true,
+    "twist_order_divisible_by_3": true,
+    "twist_cofactor_3_times_383bit_prime": true,
+    "twist_point_killed_by_3xP383_not_3": true,
+    "beta_cubed_eq_1_ne_1": true,
+    "beta_min_poly_b2_b_1_eq_0": true,
+    "lambda_cubed_eq_1_ne_1": true,
+    "lambda_min_poly_l2_l_1_eq_0": true,
+    "phi_G_equals_lambda_G": true,
+    "glv_lattice_det_equals_n": true,
+    "glv_lattice_vectors_in_kernel": true,
+    "glv_1000_splits_under_2_192": true,
+    "glv_point_mul_matches_standard": true,
+    "nm1_factorization_exact": true,
+    "nm1_factors_all_prime": true,
+    "embedding_degree_exact_n_minus_1": true,
+    "finney512_p_and_n_prime": true,
+    "finney512_nG_is_infinity_and_twist_3xP511": true,
+    "finney512_embedding_degree_exact_n_minus_1": true
+  },
+  "max_observed_glv_half_bits_in_1000_trials": 192,
+  "like_for_like_python_scalar_mult_benchmarks": {
+    "secp256k1_plain_ms": 25.601,
+    "finney384_plain_ms": 69.412,
+    "finney384_glv_shamir_ms": 41.233,
+    "glv_speedup_on_384": 1.683,
+    "finney384_glv_vs_secp256k1_plain_ratio": 1.611
+  },
+  "classical_and_quantum_security": {
+    "secp256k1_pollard_rho_bits": 127.8,
+    "finney384_pollard_rho_bits": 191.8,
+    "finney384_twist_pollard_rho_bits": 191.2,
+    "roetteler_2017_shor_256bit": {
+      "logical_qubits": 2330,
+      "toffoli_gates": 126000000000.0
+    },
+    "roetteler_2017_shor_384bit": {
+      "logical_qubits": 3484,
+      "toffoli_gates": 439000000000.0,
+      "qubit_ratio": 1.495,
+      "toffoli_ratio": 3.484
+    },
+    "roetteler_2017_shor_521bit": {
+      "logical_qubits": 4719,
+      "toffoli_gates": 1140000000000.0,
+      "qubit_ratio": 2.025,
+      "toffoli_ratio": 9.048
+    },
+    "primed_fleet_384bit_scaled_onspend_sec": 52.16,
+    "primed_fleet_384bit_k1_mempool_theft_pct": 91.67,
+    "primed_fleet_384bit_k2_mempool_theft_pct": 99.64
+  },
+  "hybrid_p2mr_costs": {
+    "secp256k1_plus_SHRINCS_stateful_1in_2out_vb": 321.75,
+    "secp384k1_xonly_delta_wu_over_secp256k1": 48,
+    "secp384k1_xonly_delta_vbytes_per_input": 12.0,
+    "finney512_xonly_delta_wu_over_secp256k1": 96,
+    "finney512_xonly_delta_vbytes_per_input": 24.0
+  },
+  "key_mapping_and_cross_curve_dleq_audit": {
+    "reused_256bit_privkey_entropy_bits": 256,
+    "pollard_kangaroo_cost_on_256bit_scalar_in_secp384k1": "2^128 group ops! Reusing a secp256k1 secret x in [1, n_256) caps Finney-384 classical security at 128 bits via Pollard's kangaroo / BSGS on the known [1, n_256) interval, completely negating the 192-bit classical gain!",
+    "naive_single_challenge_schnorr_dleq_soundness": "UNSOUND across distinct prime orders (n_256 != n_384): s = r + c*x mod n_256 vs mod n_384 wrap differently; without bit-decomposition range proofs, an attacker can forge mismatched discrete logs via CRT.",
+    "sound_copz_cross_group_dleq_bytes_256bit_128sec": 1392,
+    "sound_copz_cross_group_dleq_vbytes": 348.0
+  }
+}
