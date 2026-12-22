@@ -29,3 +29,6 @@ Reproducible Python 3.14, Node 24, and Clarity 7 (`vitest` / `@hirosystems/clari
 18. [`18_BRAM_COHEN_SHRINCS_STATELESS_CHECK.md`](reports/18_BRAM_COHEN_SHRINCS_STATELESS_CHECK.md) — Byte-identical reproduction of `bramcohen/layered-ring-hash-signatures` (`@ f879f21`) against `BlockstreamResearch/SPHINCS-Parameters` (`@ b84af7a`) + `P2MR` pricing & Cortex-M4 vs `STM32U585` HWW latencies.
 19. [`19_2OF3_P2MR_SHRINCS_NAEST_MLDSA_TEST.md`](reports/19_2OF3_P2MR_SHRINCS_NAEST_MLDSA_TEST.md) — Exact `2-of-3` `P2MR` Design A vs Design B test (`SHRINCS`, `NAEST` `7,210 B` cap-overflow vs `FAEST-EM-128s` `3,466 B`, `ML-DSA-44`) & `SHAKE-256` Keccak Fiat-Shamir coupling audit.
 20. [`20_SECP384K1_BIGCURVE_HYBRID_TEST.md`](reports/20_SECP384K1_BIGCURVE_HYBRID_TEST.md) — `30/30` independent pure-Python curve/GLV/embedding-degree checks + Lean 4 gap audit + cross-curve `2^128` Kangaroo key-reuse & `1,392 B` `COPZ` DLEQ proof analysis on `Roasbeef/secp384k1` (`@ 41a059d`).
+
+### Wave 4
+21. [`21_CCIP028_PR14_FINAL_AUDIT.md`](reports/21_CCIP028_PR14_FINAL_AUDIT.md) — Clarity 7 Simnet parity audit of `Rapha-btc/ccip028` PR #14 (`test/pr14-edge-sims` @ `bd92d95`) against deployed `swap-router-sbtc-stx-jing-v6-1` and `markets-sbtc-stx-jing-v6-5` (`89/89` Vitest tests).
